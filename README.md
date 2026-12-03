@@ -13,4 +13,4 @@ AI engineer building LLM agents and the evaluation harnesses that keep them hone
 - 2nd Place, Community Healthcare AI App Hackathon (Jul 2026)
 - Excellence Award, KAIST Computational Neuroscience Winter School (2025)
 
-📫 choechiwon5@kaist.ac.kr
+📫 choechiwon5@kaist.ac.kr · 📄 [CV](https://github.com/winner-choichi/winner-choichi/blob/main/cv.pdf)
